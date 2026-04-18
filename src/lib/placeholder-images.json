@@ -3,31 +3,31 @@
     {
       "id": "mysore-palace",
       "description": "The majestic Mysore Palace illuminated at night.",
-      "imageUrl": "https://picsum.photos/seed/mysore1/1200/800",
+      "imageUrl": "https://images.unsplash.com/photo-1590766940554-634a7ed41450?fm=jpg",
       "imageHint": "Mysore Palace"
     },
     {
       "id": "chamundi-hills",
       "description": "View of the Chamundeshwari Temple atop the hills.",
-      "imageUrl": "https://picsum.photos/seed/mysore2/1200/800",
+      "imageUrl": "https://www.mysoretourism.org.in/images/v2/places-to-visit/chamundeshwari-temple-header-mysore-tourism.jpg",
       "imageHint": "Chamundi Hills"
     },
     {
       "id": "brindavan-gardens",
       "description": "The symmetrical beauty of Brindavan Gardens.",
-      "imageUrl": "https://picsum.photos/seed/mysore3/1200/800",
+      "imageUrl": "https://www.inmysore.com/images/mysore-attractions/brindavan-gardens/brindavan-gardens-evening-hero.jpg",
       "imageHint": "Brindavan Gardens"
     },
     {
       "id": "st-philomena",
       "description": "The Neo-Gothic architecture of St. Philomena's Church.",
-      "imageUrl": "https://picsum.photos/seed/mysore4/1200/800",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/India_-_St._Philomena%27s_Church_02.jpg",
       "imageHint": "Philomena Church"
     },
     {
       "id": "mysore-zoo",
       "description": "Exotic wildlife at the Sri Chamarajendra Zoological Gardens.",
-      "imageUrl": "https://picsum.photos/seed/mysore5/1200/800",
+      "imageUrl": "https://www.kiomoi.com/attractions/mysore-zoo-in-mysore-1896",
       "imageHint": "Mysore Zoo"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": "devaraja-market",
       "description": "The vibrant colors and energy of Devaraja Market.",
-      "imageUrl": "https://picsum.photos/seed/mysore7/1200/800",
+      "imageUrl": "https://live.staticflickr.com/795/26122814327_92ca244af6_b.jpg",
       "imageHint": "Indian Market"
     },
     {

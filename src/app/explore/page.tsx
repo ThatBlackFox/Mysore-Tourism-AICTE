@@ -1,15 +1,14 @@
-
 "use client";
 
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Navbar } from "@/components/Navbar";
-import { ATTRACTIONS, Attraction } from "@/lib/attractions";
+import { ATTRACTIONS } from "@/lib/attractions";
 import { FavoriteButton } from "@/components/FavoriteButton";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Search, Filter, ChevronRight } from "lucide-react";
+import { Search, Compass, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const CATEGORIES = ["All", "Heritage", "Nature", "Spiritual", "Market"];

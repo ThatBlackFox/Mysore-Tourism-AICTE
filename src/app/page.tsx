@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import Link from "next/link";
 import { Compass, Sparkles, MapPin, ChevronRight } from "lucide-react";
@@ -7,9 +6,11 @@ import { ATTRACTIONS } from "@/lib/attractions";
 import { FavoriteButton } from "@/components/FavoriteButton";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function Home() {
   const featured = ATTRACTIONS.slice(0, 3);
+  const heroImage = PlaceHolderImages.find(img => img.id === 'mysore-palace')?.imageUrl || "https://images.unsplash.com/photo-1590766940554-634a7ed41450?fm=jpg";
 
   return (
     <div className="min-h-screen pb-20 md:pb-0 bg-background overflow-x-hidden">
@@ -18,7 +19,7 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-[60vh] md:h-[80vh] flex items-center">
         <Image
-          src="https://picsum.photos/seed/mysorehero/1920/1080"
+          src={heroImage}
           alt="Mysore Palace"
           fill
           className="object-cover brightness-50"
