@@ -1,5 +1,3 @@
-# Firebase Studio
+# Mysore Royal Guide App
 
-This is a NextJS starter in Firebase Studio.
-
-To get started, take a look at src/app/page.tsx.
+Made with love from VVCE 
